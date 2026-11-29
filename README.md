@@ -1,87 +1,69 @@
 
-<h1 align="center">Shruti Deginal</h1>
+<h1 align="left">SHRUTI DEGINAL</h1>
+
+<h3 align="left">2nd-Year CSE Student | Software Development & Problem Solving</h3>
 
 <p align="left">
-  <b>2nd Year B.E. Computer Science & Engineering</b><br/>
-  KLE Technological University | CGPA: 8.54 | Batch: 2025–2029
-</p>
-
-<p align="left">
-  Interested in Software Engineering, Problem Solving and Full-Stack Development.
+  <b>KLE Technological University</b> · Hubballi, India<br>
+  <b>CGPA:</b> 8.54 &nbsp;|&nbsp; <b>Batch:</b> 2025–2029
 </p>
 
 ---
 
-<h2 align="center">🤝 Connect with me</h2>
+### Connect with me
 
-<p align="center">
+<p align="left">
   <a href="https://www.linkedin.com/in/shruti-m-deginal/">
-    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://github.com/deginalshruti">
-    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="mailto:degianlshruti@gmail.com">
-    <img src="https://img.shields.io/badge/GMAIL-D44638?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://www.instagram.com/shruti_md07/">
-    <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Instagram-Connect-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
 </p>
 
-<p align="center">
+<p align="left">
   <a href="https://leetcode.com/u/shruti7_/">
-    <img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
   </a>
   <a href="https://codeforces.com/profile/Shruti_M_Deginal">
-    <img src="https://img.shields.io/badge/CODEFORCES-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Codeforces-Profile-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" />
   </a>
 </p>
 
 ---
 
-<h2 align="center">👩‍💻 About Me</h2>
+### About Me
 
-- Currently pursuing B.E. in Computer Science & Engineering.
+- Computer Science and Engineering student passionate about technology and software development.
 - Practicing Data Structures and Algorithms using C++.
-- Exploring Full-Stack Web Development.
-- Building practical projects to improve software development skills.
-- Interested in Open Source Contributions and Software Engineering opportunities.
+- Learning full-stack web development.
+- Interested in problem solving, building practical projects, and open-source contributions.
+- Continuously learning and improving my technical skills.
 
----
+### Technical Skills
 
-<h2 align="center">💻 Technical Skills</h2>
+**Programming Languages & Development**
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,html,css,js,nodejs,git,github&theme=dark" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,html,css,js,nodejs" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/SQL-Database-4479A1?style=for-the-badge&logo=sqlite&logoColor=white"/>
+**Tools & Technologies**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github" />
+  <img src="https://img.shields.io/badge/SQL-Structured_Query_Language-4479A1?style=for-the-badge" />
 </p>
 
----
+### Problem Solving
 
-<h2 align="center">🚀 Projects</h2>
-
-### 🏍️ AutoCare – Motorcycle Management Platform
-
-A web-based platform focused on motorcycle maintenance and servicing.
-
-- Spare parts browsing and purchasing.
-- Mechanic installation services.
-- Bike servicing management.
-- Service tracking and notifications.
-- Customer feedback and ratings.
-
-**Tech Stack:** HTML, CSS, JavaScript, Node.js.
-
-*Currently under development.*
-
-### 💻 Data Structures & Algorithms
-
-Practicing problem-solving using C++.
-
+- Data Structures and Algorithms
 - Arrays and Strings
 - Binary Search
 - Recursion
@@ -90,25 +72,29 @@ Practicing problem-solving using C++.
 - Trees and Graphs
 - Dynamic Programming
 
----
+### Projects
 
-<h2 align="center">📊 GitHub Statistics</h2>
+**AutoCare – Motorcycle Management System**  
+A web-based platform designed to simplify motorcycle servicing, spare parts purchasing, mechanic installation, service tracking, and customer feedback.
 
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=deginalshruti&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deginalshruti&layout=compact&theme=tokyonight&hide_border=true"/>
+*Status: In Development*
+
+**Data Structures & Algorithms**  
+C++ implementations and problem-solving practice covering fundamental data structures and algorithms.
+
+### GitHub Statistics
+
+<p align="left">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=deginalshruti&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deginalshruti&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="left">
+  <img src="https://streak-stats.demolab.com?user=deginalshruti&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
 
-<h2 align="center">🔥 Contribution Streak</h2>
-
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=deginalshruti&theme=tokyonight&hide_border=true"/>
-</p>
-
----
-
-<p align="center">
-  <b>Code • Learn • Build • Repeat</b>
+  <i>Learning consistently. Building with purpose. Growing through problem solving.</i>
 </p>
