@@ -1,19 +1,18 @@
 
-<div align="center">
+<h1 align="center">Shruti Deginal</h1>
 
-# SHRUTI DEGINAL 👋
+<p align="left">
+  <b>2nd Year B.E. Computer Science & Engineering</b><br/>
+  KLE Technological University | CGPA: 8.54 | Batch: 2025–2029
+</p>
 
-### B.E. Computer Science & Engineering
-
-**KLE Technological University | CGPA: 8.54 | 2025–2029**
-
-Building Solutions • Solving Problems • Growing Every Day
-
-</div>
+<p align="left">
+  Interested in Software Engineering, Problem Solving and Full-Stack Development.
+</p>
 
 ---
 
-## 🤝 Connect with me
+<h2 align="center">🤝 Connect with me</h2>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/shruti-m-deginal/">
@@ -41,52 +40,41 @@ Building Solutions • Solving Problems • Growing Every Day
 
 ---
 
-## 👩‍💻 About Me
+<h2 align="center">👩‍💻 About Me</h2>
 
-- 🎓 B.E. Computer Science & Engineering student at KLE Technological University.
-- 📚 Current CGPA: 8.54.
-- 💻 Practicing Data Structures & Algorithms using C++.
-- 🌐 Exploring Full-Stack Web Development.
-- 🚀 Building real-world software projects.
-- 🤝 Interested in Open Source Contributions.
-- 🎯 Aspiring Software Engineer.
+- Currently pursuing B.E. in Computer Science & Engineering.
+- Practicing Data Structures and Algorithms using C++.
+- Exploring Full-Stack Web Development.
+- Building practical projects to improve software development skills.
+- Interested in Open Source Contributions and Software Engineering opportunities.
 
 ---
 
-## 🛠️ Technical Skills
+<h2 align="center">💻 Technical Skills</h2>
 
-<div align="center">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,html,css,js,nodejs,git,github&theme=dark" />
+</p>
 
-### Programming Languages & Web Technologies
-
-<img src="https://skillicons.dev/icons?i=python,c,cpp,html,css,js,nodejs&theme=dark" />
-
-### Development Tools
-
-<img src="https://skillicons.dev/icons?i=git,github&theme=dark" />
-
-### Database
-
-<img src="https://img.shields.io/badge/SQL-DATABASE-4479A1?style=for-the-badge" />
-
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/SQL-Database-4479A1?style=for-the-badge&logo=sqlite&logoColor=white"/>
+</p>
 
 ---
 
-## 🚀 Featured Projects
+<h2 align="center">🚀 Projects</h2>
 
 ### 🏍️ AutoCare – Motorcycle Management Platform
 
-A motorcycle-focused management and servicing platform designed to simplify bike maintenance.
+A web-based platform focused on motorcycle maintenance and servicing.
 
-**Key Features:**
 - Spare parts browsing and purchasing.
 - Mechanic installation services.
-- Motorcycle servicing management.
-- Service status tracking and notifications.
+- Bike servicing management.
+- Service tracking and notifications.
 - Customer feedback and ratings.
 
-**Technologies:** HTML, CSS, JavaScript, Node.js.
+**Tech Stack:** HTML, CSS, JavaScript, Node.js.
 
 *Currently under development.*
 
@@ -94,7 +82,6 @@ A motorcycle-focused management and servicing platform designed to simplify bike
 
 Practicing problem-solving using C++.
 
-**Topics:**
 - Arrays and Strings
 - Binary Search
 - Recursion
@@ -105,32 +92,23 @@ Practicing problem-solving using C++.
 
 ---
 
-## 📊 GitHub Statistics
+<h2 align="center">📊 GitHub Statistics</h2>
 
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=deginalshruti&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deginalshruti&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=deginalshruti&show_icons=true&theme=tokyonight&hide_border=true"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deginalshruti&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>
 
 ---
 
-## 🔥 Contribution Streak
+<h2 align="center">🔥 Contribution Streak</h2>
 
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=deginalshruti&theme=tokyonight&hide_border=true" width="75%" />
-
-</div>
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=deginalshruti&theme=tokyonight&hide_border=true"/>
+</p>
 
 ---
 
-<div align="center">
-
-### CODE • LEARN • BUILD • REPEAT
-
-*Consistency creates excellence.*
-
-</div>
+<p align="center">
+  <b>Code • Learn • Build • Repeat</b>
+</p>
