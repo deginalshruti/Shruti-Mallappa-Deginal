@@ -1,32 +1,51 @@
 
 <div align="center">
 
-# SHRUTI DEGINAL
+# SHRUTI DEGINAL 👋
 
-### Computer Science Engineering Student | Aspiring Software Engineer
+### B.E. Computer Science & Engineering
+
+**KLE Technological University | CGPA: 8.54 | 2025–2029**
 
 Building Solutions • Solving Problems • Growing Every Day
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/shruti-m-deginal/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/deginalshruti">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="mailto:degianlshruti@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-</p>
 
 </div>
 
 ---
 
+## 🤝 Connect with me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/shruti-m-deginal/">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/deginalshruti">
+    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="mailto:degianlshruti@gmail.com">
+    <img src="https://img.shields.io/badge/GMAIL-D44638?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://www.instagram.com/shruti_md07/">
+    <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://leetcode.com/u/shruti7_/">
+    <img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+  </a>
+  <a href="https://codeforces.com/profile/Shruti_M_Deginal">
+    <img src="https://img.shields.io/badge/CODEFORCES-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/>
+  </a>
+</p>
+
+---
+
 ## 👩‍💻 About Me
 
-- 🎓 Computer Science Engineering student.
-- 💻 Practicing Data Structures and Algorithms using C++.
+- 🎓 B.E. Computer Science & Engineering student at KLE Technological University.
+- 📚 Current CGPA: 8.54.
+- 💻 Practicing Data Structures & Algorithms using C++.
 - 🌐 Exploring Full-Stack Web Development.
 - 🚀 Building real-world software projects.
 - 🤝 Interested in Open Source Contributions.
@@ -38,7 +57,7 @@ Building Solutions • Solving Problems • Growing Every Day
 
 <div align="center">
 
-### Programming Languages & Web Development
+### Programming Languages & Web Technologies
 
 <img src="https://skillicons.dev/icons?i=python,c,cpp,html,css,js,nodejs&theme=dark" />
 
@@ -48,7 +67,7 @@ Building Solutions • Solving Problems • Growing Every Day
 
 ### Database
 
-<img src="https://img.shields.io/badge/SQL-Database-4479A1?style=for-the-badge&logo=sqlite&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL-DATABASE-4479A1?style=for-the-badge" />
 
 </div>
 
@@ -58,9 +77,9 @@ Building Solutions • Solving Problems • Growing Every Day
 
 ### 🏍️ AutoCare – Motorcycle Management Platform
 
-A motorcycle-focused management and servicing platform.
+A motorcycle-focused management and servicing platform designed to simplify bike maintenance.
 
-**Planned Features:**
+**Key Features:**
 - Spare parts browsing and purchasing.
 - Mechanic installation services.
 - Motorcycle servicing management.
@@ -102,7 +121,7 @@ Practicing problem-solving using C++.
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=deginalshruti&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" width="75%" />
+<img src="https://streak-stats.demolab.com?user=deginalshruti&theme=tokyonight&hide_border=true" width="75%" />
 
 </div>
 
