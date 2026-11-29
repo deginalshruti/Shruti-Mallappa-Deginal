@@ -1,5 +1,5 @@
 
-<h1 align="left">SHRUTI DEGINAL</h1>
+<h1 align="left">SHRUTI M D</h1>
 
 <h3 align="left">2nd-Year CSE Student | Software Development & Problem Solving</h3>
 
@@ -40,25 +40,30 @@
 
 ### About Me
 
-- Computer Science and Engineering student passionate about technology and software development.
+- Second-year Computer Science and Engineering student.
 - Practicing Data Structures and Algorithms using C++.
 - Learning full-stack web development.
-- Interested in problem solving, building practical projects, and open-source contributions.
-- Continuously learning and improving my technical skills.
+- Currently learning SQL queries and Database Management Systems (DBMS).
+- Interested in software development, problem solving, and open-source contributions.
+- Focused on improving my technical skills through consistent practice and projects.
 
 ### Technical Skills
 
-**Programming Languages & Development**
+**Programming Languages & Web Development**
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=c,cpp,python,html,css,js,nodejs" />
 </p>
 
-**Tools & Technologies**
+**Database & Tools**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github" />
-  <img src="https://img.shields.io/badge/SQL-Structured_Query_Language-4479A1?style=for-the-badge" />
+  <img src="https://skillicons.dev/icons?i=mysql,git,github" />
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/SQL-Currently_Learning-4479A1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/DBMS-Currently_Learning-6C63FF?style=for-the-badge" />
 </p>
 
 ### Problem Solving
@@ -74,12 +79,14 @@
 
 ### Projects
 
-**AutoCare – Motorcycle Management System**  
+**AutoCare – Motorcycle Management System**
+
 A web-based platform designed to simplify motorcycle servicing, spare parts purchasing, mechanic installation, service tracking, and customer feedback.
 
 *Status: In Development*
 
-**Data Structures & Algorithms**  
+**Data Structures & Algorithms**
+
 C++ implementations and problem-solving practice covering fundamental data structures and algorithms.
 
 ### GitHub Statistics
