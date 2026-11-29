@@ -5,17 +5,17 @@
 
 ### Computer Science Engineering Student | Aspiring Software Engineer
 
-**Building solutions. Solving problems. Creating impact.**
+Building solutions • Solving problems • Learning every day
 
-<p>
-  <a href="https://github.com/deginalshruti">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github"/>
-  </a>
+<p align="center">
   <a href="https://www.linkedin.com/in/shruti-m-deginal/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/deginalshruti">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
   <a href="mailto:degianlshruti@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
 
@@ -26,30 +26,18 @@
 ## 👩‍💻 About Me
 
 - 🎓 Computer Science Engineering student.
-- 💻 Interested in Software Engineering and Problem Solving.
-- 🧠 Practicing Data Structures & Algorithms using C++.
-- 🌐 Learning Full-Stack Web Development.
-- 🚀 Building real-world projects and exploring new technologies.
-- 🤝 Interested in Open Source Contributions.
-- 🎯 Working towards becoming a strong Software Engineer.
+- 💻 Practicing Data Structures & Algorithms using C++.
+- 🌐 Exploring Full-Stack Web Development.
+- 🚀 Building real-world software projects.
+- 🤝 Interested in Open Source and Software Engineering.
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ Tech Stack
 
 <div align="center">
 
-### Programming Languages
-
-<img src="https://skillicons.dev/icons?i=c,cpp,python,js" />
-
-### Web Development
-
-<img src="https://skillicons.dev/icons?i=html,css,nodejs" />
-
-### Tools & Databases
-
-<img src="https://skillicons.dev/icons?i=git,github,mysql" />
+<img src="https://skillicons.dev/icons?i=python,c,cpp,html,css,js,nodejs,git,github,mysql&theme=dark" />
 
 </div>
 
@@ -57,28 +45,23 @@
 
 ## 🚀 Featured Projects
 
-### 🏍️ AutoCare – Motorcycle Management Platform
+### 🏍️ AutoCare
+Motorcycle Management and Service Platform.
 
-A web-based platform designed to simplify motorcycle maintenance and servicing.
+- Spare parts management
+- Mechanic installation services
+- Bike servicing
+- Service tracking and notifications
+- Customer feedback and ratings
 
-**Key Features:**
-- Spare parts browsing and purchasing.
-- Mechanic installation services.
-- Motorcycle servicing management.
-- Service status tracking and notifications.
-- Customer feedback and ratings.
+**Tech:** HTML, CSS, JavaScript, Node.js
 
-**Technologies:** HTML, CSS, JavaScript and Node.js.
+*Currently in development.*
 
-*Currently under development.*
+### 💻 DSA & Problem Solving
 
----
+Consistent practice of Data Structures and Algorithms using C++.
 
-### 💻 Data Structures & Algorithms
-
-Strengthening problem-solving skills through consistent practice.
-
-**Topics:**
 - Arrays and Strings
 - Binary Search
 - Recursion
@@ -87,51 +70,29 @@ Strengthening problem-solving skills through consistent practice.
 - Trees and Graphs
 - Dynamic Programming
 
-**Language:** C++
-
----
-
-## 🌱 Currently Learning
-
-- Advanced Data Structures & Algorithms
-- Backend Development with Node.js
-- Database Management and SQL
-- Software Development Practices
-- Open Source Contribution
-
 ---
 
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=deginalshruti&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=deginalshruti&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deginalshruti&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deginalshruti&layout=compact&theme=tokyonight&hide_border=true" />
 
-<br/>
+<br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=deginalshruti&theme=tokyonight&hide_border=true" />
+<img width="65%" src="https://streak-stats.demolab.com?user=deginalshruti&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
-## 🤝 Connect With Me
+## 📈 Contribution Activity
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/shruti-m-deginal/">
-<img src="https://img.shields.io/badge/LinkedIn-Shruti%20Deginal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/deginalshruti">
-<img src="https://img.shields.io/badge/GitHub-deginalshruti-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="mailto:degianlshruti@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Email%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=deginalshruti&theme=tokyo-night&hide_border=true" width="100%"/>
 
 </div>
 
@@ -139,8 +100,8 @@ Strengthening problem-solving skills through consistent practice.
 
 <div align="center">
 
-### ✨ Code. Learn. Build. Repeat.
+### Code. Learn. Build. Repeat.
 
-*Every day is an opportunity to become better than yesterday.*
+*Consistency creates progress.*
 
 </div>
